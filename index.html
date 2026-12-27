@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10131b">
+  <meta name="description" content="A parked-use browser companion and compatibility checker for CarPlay and Android Auto.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>RoadBrowse</title>
+</head>
+<body>
+  <main class="shell">
+    <header><div class="brand"><span class="mark">R</span><div><h1>RoadBrowse</h1><p>Browser companion · parked use</p></div></div><span class="badge">OPEN SOURCE</span></header>
+    <section class="hero"><div class="eyebrow">A CLEAR VIEW OF WHAT'S SUPPORTED</div><h2>Web access,<br><em>without the guesswork.</em></h2><p class="intro">Open the web on your phone and check what your car platform supports. RoadBrowse does not project a browser onto the car display.</p></section>
+    <section class="panel" aria-labelledby="browse-title"><div class="panel-head"><div><span class="step">01 / BROWSER</span><h3 id="browse-title">Open a website</h3></div><span class="icon">↗</span></div><form id="browse-form"><label class="sr-only" for="url">Website address</label><input id="url" type="text" inputmode="url" placeholder="example.com" autocomplete="url"><button type="submit">Open tab <span>↗</span></button></form><div class="favorites-head"><span>QUICK LINKS</span><button id="add-favorite" class="text-button" type="button">＋ Save current</button></div><div id="favorites" class="favorites"></div></section>
+    <section class="panel compatibility"><div class="panel-head"><div><span class="step">02 / COMPATIBILITY</span><h3>Your platform</h3></div><span class="icon">⌁</span></div><div id="platform" class="platform"></div><div class="support-grid"><article><div class="platform-label"><span class="dot apple"></span>APPLE CARPLAY</div><strong>Browser projection unavailable</strong><p>Public CarPlay APIs do not provide an unrestricted web browser surface.</p></article><article><div class="platform-label"><span class="dot android"></span>ANDROID AUTO</div><strong>Browser projection unavailable</strong><p>Android Auto supports selected app categories; general web browsing is not one of them.</p></article></div></section>
+    <aside class="notice"><span class="notice-icon">i</span><p><strong>Park first.</strong> This companion is for use while parked. Never browse while driving. It does not alter or bypass vehicle software.</p></aside>
+    <footer><span>ROADBROWSE <span id="year"></span></span><a href="https://github.com" target="_blank" rel="noreferrer">Open source · MIT</a></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
